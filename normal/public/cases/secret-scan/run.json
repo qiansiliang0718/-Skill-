@@ -1,0 +1,9 @@
+{
+  "script": "../../skills/secret-scan/scripts/scan_secrets.py",
+  "cwd": "input",
+  "argv": [
+    "notes.txt",
+    "--json"
+  ],
+  "expected_exit": 0
+}

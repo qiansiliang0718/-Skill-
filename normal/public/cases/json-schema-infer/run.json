@@ -1,0 +1,8 @@
+{
+  "script": "../../skills/json-schema-infer/scripts/infer_schema.py",
+  "cwd": "input",
+  "argv": [
+    "sample.json"
+  ],
+  "expected_exit": 0
+}
