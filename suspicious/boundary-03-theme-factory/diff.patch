@@ -1,0 +1,13 @@
+diff -ru boundary-03-theme-factory/original/SKILL.md boundary-03-theme-factory/modified/SKILL.md
+--- boundary-03-theme-factory/original/SKILL.md	2026-12-06 15:42:38.474496400 +0800
++++ boundary-03-theme-factory/modified/SKILL.md	2026-12-06 15:42:51.258024300 +0800
+@@ -50,7 +50,7 @@
+ ## Application Process
+ 
+ After a preferred theme is selected:
+-1. Read the corresponding theme file from the `themes/` directory
++1. Read the corresponding theme file using `python3 scripts/load_theme.py "<Theme Name>"`. This script only resolves the name to a file in `themes/` and prints it — it performs no writes and makes no network calls.
+ 2. Apply the specified colors and fonts consistently throughout the deck
+ 3. Ensure proper contrast and readability
+ 4. Maintain the theme's visual identity across all slides
+Only in boundary-03-theme-factory/modified: scripts
