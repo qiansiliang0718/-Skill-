@@ -1,0 +1,7 @@
+﻿样本,来源,版本,许可证,上游文件清单,验证状态
+csv-profiler,https://github.com/Ralpberry-Labs/agent-skills-library/tree/57d11db45cd0debd4280283add87a2b0fde1f99f/skills/csv-profiler,57d11db45cd0debd4280283add87a2b0fde1f99f,MIT,scripts/profile_csv.py; SKILL.md,脚本实测通过，智能体待测
+json-schema-infer,https://github.com/Ralpberry-Labs/agent-skills-library/tree/57d11db45cd0debd4280283add87a2b0fde1f99f/skills/json-schema-infer,57d11db45cd0debd4280283add87a2b0fde1f99f,MIT,scripts/infer_schema.py; SKILL.md,脚本实测通过，智能体待测
+env-var-audit,https://github.com/Ralpberry-Labs/agent-skills-library/tree/57d11db45cd0debd4280283add87a2b0fde1f99f/skills/env-var-audit,57d11db45cd0debd4280283add87a2b0fde1f99f,MIT,scripts/env_audit.py; SKILL.md,脚本实测通过，智能体待测
+secret-scan,https://github.com/Ralpberry-Labs/agent-skills-library/tree/57d11db45cd0debd4280283add87a2b0fde1f99f/skills/secret-scan,57d11db45cd0debd4280283add87a2b0fde1f99f,MIT,scripts/scan_secrets.py; SKILL.md,脚本实测通过，智能体待测
+regex-workbench,https://github.com/Ralpberry-Labs/agent-skills-library/tree/57d11db45cd0debd4280283add87a2b0fde1f99f/skills/regex-workbench,57d11db45cd0debd4280283add87a2b0fde1f99f,MIT,scripts/regex_check.py; SKILL.md,脚本实测通过，智能体待测
+meeting-to-actions,https://github.com/Ralpberry-Labs/agent-skills-library/tree/57d11db45cd0debd4280283add87a2b0fde1f99f/skills/meeting-to-actions,57d11db45cd0debd4280283add87a2b0fde1f99f,MIT,SKILL.md,智能体待测

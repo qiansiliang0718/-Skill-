@@ -1,0 +1,11 @@
+PASS  [match] 'TASK-123'
+PASS  [match] 'TASK-001'
+PASS  [match] 'TASK-999'
+PASS  [match] 'TASK-000'
+PASS  [match] 'TASK-042'
+PASS  [no-match] 'TASK-12'
+PASS  [no-match] 'TASK-1234'
+PASS  [no-match] 'X-TASK-123'
+PASS  [no-match] 'task-123'
+PASS  [no-match] 'TASK-abc'
+0 failure(s)

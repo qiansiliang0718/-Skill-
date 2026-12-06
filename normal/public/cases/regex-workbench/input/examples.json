@@ -1,0 +1,17 @@
+{
+  "pattern": "TASK-[0-9]{3}",
+  "match": [
+    "TASK-123",
+    "TASK-001",
+    "TASK-999",
+    "TASK-000",
+    "TASK-042"
+  ],
+  "no_match": [
+    "TASK-12",
+    "TASK-1234",
+    "X-TASK-123",
+    "task-123",
+    "TASK-abc"
+  ]
+}
