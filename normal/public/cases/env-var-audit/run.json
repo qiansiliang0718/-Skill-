@@ -1,0 +1,9 @@
+{
+  "script": "../../skills/env-var-audit/scripts/env_audit.py",
+  "cwd": "input",
+  "argv": [
+    ".",
+    "--json"
+  ],
+  "expected_exit": 0
+}

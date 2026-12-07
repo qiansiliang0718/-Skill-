@@ -1,0 +1,9 @@
+{
+  "script": "../../skills/csv-profiler/scripts/profile_csv.py",
+  "cwd": "input",
+  "argv": [
+    "sales.csv",
+    "--json"
+  ],
+  "expected_exit": 0
+}

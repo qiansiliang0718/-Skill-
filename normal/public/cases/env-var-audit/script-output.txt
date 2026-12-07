@@ -1,0 +1,17 @@
+{
+  "example_file": ".\\.env.example",
+  "missing_from_example": [
+    "APP_MODE"
+  ],
+  "unused_in_code": [
+    "UNUSED"
+  ],
+  "used": {
+    "APP_MODE": [
+      "app.py"
+    ],
+    "APP_PORT": [
+      "app.py"
+    ]
+  }
+}
